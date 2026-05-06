@@ -14,13 +14,12 @@ This project includes:
 
 ```bash
 git clone https://github.com/bhaskarhocane/automation-api-testing-w-pytest.git    
-cd automation-api-testing-w-pytest
 ```
 
 ## Create Virtual Env
 ```bash
-python -m venv venv   
-source venv/bin/activate
+python3 -m venv .venv   
+source .venv/bin/activate
 ```
 
 ## Install Dependencies
@@ -35,8 +34,9 @@ pip install -r requirements.txt
 
 
 # Run FastAPI Server
-
-uvicorn main:app
+```bash
+uvicorn mock_apis.main:app
+```
 
 [Open Swagger](http://127.0.0.1:8000/docs)
 
@@ -88,7 +88,7 @@ pytest -v
 
 ## HTML Report
 ```
-pytest --html=report.html --self-contained-html
+pytest --html=reports/report.html --self-contained-html
 ```
 
 Open report.html in browser
