@@ -13,8 +13,8 @@ This project includes:
 ## Clone Repo
 
 ```bash
-git clone <your-repo-link>    
-cd <project-folder>
+git clone https://github.com/bhaskarhocane/automation-api-testing-w-pytest.git    
+cd automation-api-testing-w-pytest
 ```
 
 ## Create Virtual Env
